@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./promise.css" />
+    <script src="./jquery-3.7.1.min.js"></script>
+    <script src="./promise.js"></script>
+    <script src="https://unpkg.com/axios/dist/axios.min.js"></script>
+    <script
+      type="text/javascript"
+      src="https://dapi.kakao.com/v2/maps/sdk.js?appkey=0ffc9f11e43c392595e5e3c7ed4139a7"
+    ></script>
+  </head>
+  <body>
+    <div class="containers">
+      <div class="container-title">
+        <h2 class="wraper-title">
+          <img src="./free-icon-sun-and-cloud-15049490.png" alt="" />오늘의 날씨
+        </h2>
+      </div>
+      <div class="container-main">
+        <div class="wraper wraper-info">
+          <div class="wraps-title">현재날씨</div>
+          <div class="wraps-content">
+            <div class="wrap-icon">
+              <img src="https://placehold.co/100" alt="" class="weather-icon" />
+            </div>
+            <ul class="wrap-temp">
+              <li class="temp"><span class="main-temp"></span>℃</li>
+              <li class="temp">
+                (<span class="feels-title">체감온도:</span>
+                <span class="feels-temp"></span>℃)
+              </li>
+            </ul>
+            <ul class="wrap-info">
+              <li class="info">
+                <div class="title">최고/최저</div>
+                <div class="content">
+                  <span class="max-temp"></span>
+                  <span>/</span>
+                  <span class="min-temp"></span>
+                </div>
+              </li>
+              <li class="info">
+                <div class="title">습도</div>
+                <div class="content"><span class="humidity"></span>%</div>
+              </li>
+              <li class="info">
+                <div class="title">날씨</div>
+                <div class="content">
+                  <span class="description"></span>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="wraper wraper-map">
+          <div class="wraps-title">전국 날씨</div>
+          <div class="wraps-map" id="map"></div>
+        </div>
+      </div>
+    </div>
+    <!-- <div class="wraper-map-overlay">
+      <div class="wraper-inner">
+        <div class="wrap-icon"><img src="" alt="" /></div>
+        <div class="wrap-temp"></div>
+      </div>
+    </div> -->
+  </body>
+</html>
